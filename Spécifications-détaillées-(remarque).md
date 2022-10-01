@@ -1,0 +1,3 @@
+**Spécifications détaillées**
+
+Lors d'une discussion, on s'est mis d'accord sur le fait que les itérations dans le cahier des charges étaient déjà bien assez claires. On a donc discuté avec Mr. Beurret, on lui a dit qu'on avait une maquette et on se demandait s'il était vraiment pertinent de faire des cas d'utilisations. Il nous a donc dit de ne faire que ce qui était pertinent selon nous et qu'on avait la possibilité de ne pas faire les cas d'utilisations pour expliquer à nouveau les tâches.
